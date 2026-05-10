@@ -4,7 +4,7 @@ add
 
 About
 
-A simple tool for adding integers, written in C.
+A simple tool for adding integers or floats, written in C.
 
 ---
 
@@ -21,6 +21,9 @@ Usage
 
 Add as many integers as you want!
 	add 3 14 1 5 9
+
+Or floats!
+	add -f 3.0 0.14 0.00159
 
 ---
 
